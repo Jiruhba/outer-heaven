@@ -1,0 +1,15 @@
+{
+ "id": "app.tivibro.tv",
+ "version": "1.3.0",
+ "type": "web",
+ "title": "Outer Heaven",
+ "appDescription": "Fernsehen, Filme und Serien mit dem eigenen Zugang.",
+ "iconUri": "https://jiruhba.github.io/lg.png",
+ "sourceUrl": "https://github.com/Jiruhba/outer-heaven",
+ "rootRequired": true,
+ "ipkUrl": "https://raw.githubusercontent.com/Jiruhba/outer-heaven/main/webos/OuterHeaven-LG-1.3.ipk",
+ "ipkSize": 18725024,
+ "ipkHash": {
+  "sha256": "cf518d9b162aebab3578a36ca3636a073b77f18b821164adf216528f8130d6d9"
+ }
+}

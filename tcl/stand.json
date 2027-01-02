@@ -1,0 +1,19 @@
+{
+ "tcl": {
+  "version": "1.6",
+  "code": 26123165,
+  "size": 55850792,
+  "sha256": "93a89f57bbdb83a70917d3dd238944c9ac5be0d75b0951b84ba4c422041237ce",
+  "url": "OuterHeaven-TCL-1.6.apk",
+  "neu": [
+   "Neues Symbol: das Fuchs-Abzeichen auf dem Startbildschirm"
+  ],
+  "vorher": {
+   "version": "1.5",
+   "code": 26123166,
+   "size": 55437339,
+   "sha256": "991167fbf7b985be7568858b33469981024073421c37296a8578b3839f33e280",
+   "url": "OuterHeaven-TCL-1.6-zurueck-1.5.apk"
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "firetv": {
+  "version": "1.4",
+  "code": 26123167,
+  "size": 63598020,
+  "sha256": "898dd9577011e2d3ed8a18f52c110a3cf9bdd7760f4b4caafa54b99fdb44d141",
+  "url": "OuterHeaven-FireTV-1.4.apk",
+  "neu": [
+   "Nova ikona: lisica na početnom ekranu",
+   "Titlovi se bolje usklađuju sa zvukom, i kod snimaka iz kina i drugačije rezanih filmova",
+   "Uvod i kratak pregled sigurno se preskaču tipkom OK, a dugme ostaje duže na ekranu",
+   "Uskoro u kinu: držite OK da zabilježite film. Kad ga provajder dobije, stiže obavijest",
+   "Na pauzi se vidi dokle je film stigao, koliko još traje i kada završava",
+   "U statistici se film ili epizoda broji tek kad se pogleda 60 %"
+  ],
+  "vorher": {
+   "version": "1.3",
+   "code": 26123168,
+   "size": 61989568,
+   "sha256": "46be79b24f66d15df345d66ef0ec87bac0737f0a302dcfd1d34d6b8ecf315dcf",
+   "url": "OuterHeaven-FireTV-1.4-zurueck-1.3.apk"
+  }
+ }
+}
